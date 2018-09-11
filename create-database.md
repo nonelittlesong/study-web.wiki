@@ -16,5 +16,5 @@ grant all privileges on name.* to user@'%' identified by 'password';
 ```
 **5. 刷新**  
 ```
-flush privileges
+flush privileges;
 ```
